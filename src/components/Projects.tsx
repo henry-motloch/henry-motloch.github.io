@@ -1,6 +1,6 @@
 import { ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import gvrCover from '@/assets/gvr/cover.asset.json';
+import gvrCover from '@/assets/gvr/GVR_cover.png';
 const Projects = () => {
   const projects = [{
     title: "Process Automation Consulting for Greater Vancouver REALTORS®",
