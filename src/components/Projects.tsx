@@ -1,11 +1,11 @@
 import { ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import gvrCover from '@/assets/gvr/cover.asset.json';
+import gvrCover from '@/assets/gvr/GVR_cover.png';
 const Projects = () => {
   const projects = [{
     title: "Process Automation Consulting for Greater Vancouver REALTORS®",
     description: "Developed modular Python, Pandas, and Selenium automations to replace the manual Privacy Notice and Consent workflow, integrating with Paragon MLS and saving ~780 staff hours annually.",
-    image: gvrCover.url,
+    image: gvrCover,
     tags: ["Python", "Pandas", "Selenium", "Automation"],
     url: "/projects/gvr-automation",
     isInternalLink: true
