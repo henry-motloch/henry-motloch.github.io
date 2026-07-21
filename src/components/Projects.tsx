@@ -5,7 +5,7 @@ const Projects = () => {
   const projects = [{
     title: "Process Automation Consulting for Greater Vancouver REALTORS®",
     description: "Developed modular Python, Pandas, and Selenium automations to replace the manual Privacy Notice and Consent workflow, integrating with Paragon MLS and saving ~780 staff hours annually.",
-    image: gvrCover.url,
+    image: gvrCover,
     tags: ["Python", "Pandas", "Selenium", "Automation"],
     url: "/projects/gvr-automation",
     isInternalLink: true
