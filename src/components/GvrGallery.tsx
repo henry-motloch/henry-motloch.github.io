@@ -1,51 +1,51 @@
 import { useState } from 'react';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import cover from '@/assets/gvr/cover.asset.json';
-import gvr1 from '@/assets/gvr/GVR1.jpg.asset.json';
-import gvr2 from '@/assets/gvr/GVR2.jpg.asset.json';
-import gvr3 from '@/assets/gvr/GVR3.jpg.asset.json';
-import gvr4 from '@/assets/gvr/GVR4.jpg.asset.json';
-import gvr5 from '@/assets/gvr/GVR5.jpg.asset.json';
-import gvr6 from '@/assets/gvr/GVR6.jpg.asset.json';
-import gvr7 from '@/assets/gvr/GVR7.jpg.asset.json';
-import gvr8 from '@/assets/gvr/GVR8.jpg.asset.json';
-import gvr9 from '@/assets/gvr/GVR9.jpg.asset.json';
-import gvr10 from '@/assets/gvr/GVR10.jpg.asset.json';
-import gvr11 from '@/assets/gvr/GVR11.jpg.asset.json';
-import gvr12 from '@/assets/gvr/GVR12.jpg.asset.json';
-import gvr13 from '@/assets/gvr/GVR13.jpg.asset.json';
-import gvr14 from '@/assets/gvr/GVR14.jpg.asset.json';
-import gvr15 from '@/assets/gvr/GVR15.jpg.asset.json';
-import gvr16 from '@/assets/gvr/GVR16.jpg.asset.json';
-import gvr17 from '@/assets/gvr/GVR17.jpg.asset.json';
-import gvr18 from '@/assets/gvr/GVR18.jpg.asset.json';
-import gvr19 from '@/assets/gvr/GVR19.jpg.asset.json';
-import gvr20 from '@/assets/gvr/GVR20.jpg.asset.json';
-import gvr21 from '@/assets/gvr/GVR21.jpg.asset.json';
-import gvr22 from '@/assets/gvr/GVR22.jpg.asset.json';
-import gvr23 from '@/assets/gvr/GVR23.jpg.asset.json';
-import gvr24 from '@/assets/gvr/GVR24.jpg.asset.json';
-import gvr25 from '@/assets/gvr/GVR25.jpg.asset.json';
-import gvr26 from '@/assets/gvr/GVR26.jpg.asset.json';
-import gvr27 from '@/assets/gvr/GVR27.jpg.asset.json';
-import gvr28 from '@/assets/gvr/GVR28.jpg.asset.json';
-import gvr29 from '@/assets/gvr/GVR29.jpg.asset.json';
-import gvr30 from '@/assets/gvr/GVR30.jpg.asset.json';
-import gvr31 from '@/assets/gvr/GVR31.jpg.asset.json';
-import gvr32 from '@/assets/gvr/GVR32.jpg.asset.json';
-import gvr33 from '@/assets/gvr/GVR33.jpg.asset.json';
+import cover from '@/assets/gvr/GVR_cover.png';
+import gvr1 from '@/assets/gvr/GVR1.jpg';
+import gvr2 from '@/assets/gvr/GVR2.jpg';
+import gvr3 from '@/assets/gvr/GVR3.jpg';
+import gvr4 from '@/assets/gvr/GVR4.jpg';
+import gvr5 from '@/assets/gvr/GVR5.jpg';
+import gvr6 from '@/assets/gvr/GVR6.jpg';
+import gvr7 from '@/assets/gvr/GVR7.jpg';
+import gvr8 from '@/assets/gvr/GVR8.jpg';
+import gvr9 from '@/assets/gvr/GVR9.jpg';
+import gvr10 from '@/assets/gvr/GVR10.jpg';
+import gvr11 from '@/assets/gvr/GVR11.jpg';
+import gvr12 from '@/assets/gvr/GVR12.jpg';
+import gvr13 from '@/assets/gvr/GVR13.jpg';
+import gvr14 from '@/assets/gvr/GVR14.jpg';
+import gvr15 from '@/assets/gvr/GVR15.jpg';
+import gvr16 from '@/assets/gvr/GVR16.jpg';
+import gvr17 from '@/assets/gvr/GVR17.jpg';
+import gvr18 from '@/assets/gvr/GVR18.jpg';
+import gvr19 from '@/assets/gvr/GVR19.jpg';
+import gvr20 from '@/assets/gvr/GVR20.jpg';
+import gvr21 from '@/assets/gvr/GVR21.jpg';
+import gvr22 from '@/assets/gvr/GVR22.jpg';
+import gvr23 from '@/assets/gvr/GVR23.jpg';
+import gvr24 from '@/assets/gvr/GVR24.jpg';
+import gvr25 from '@/assets/gvr/GVR25.jpg';
+import gvr26 from '@/assets/gvr/GVR26.jpg';
+import gvr27 from '@/assets/gvr/GVR27.jpg';
+import gvr28 from '@/assets/gvr/GVR28.jpg';
+import gvr29 from '@/assets/gvr/GVR29.jpg';
+import gvr30 from '@/assets/gvr/GVR30.jpg';
+import gvr31 from '@/assets/gvr/GVR31.jpg';
+import gvr32 from '@/assets/gvr/GVR32.jpg';
+import gvr33 from '@/assets/gvr/GVR33.jpg';
 
 const GvrGallery = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
 
   const projectImages = [
-    { src: cover.url, caption: 'PNC Process Automation Workflow Map', alt: 'Cross-functional swimlane diagram of the PNC automation process' },
+    { src: cover, caption: 'PNC Process Automation Workflow Map', alt: 'Cross-functional swimlane diagram of the PNC automation process' },
     ...[gvr1, gvr2, gvr3, gvr4, gvr5, gvr6, gvr7, gvr8, gvr9, gvr10,
        gvr11, gvr12, gvr13, gvr14, gvr15, gvr16, gvr17, gvr18, gvr19, gvr20,
        gvr21, gvr22, gvr23, gvr24, gvr25, gvr26, gvr27, gvr28, gvr29, gvr30,
-       gvr31, gvr32, gvr33].map((a, i) => ({
-      src: a.url,
+       gvr31, gvr32, gvr33].map((src, i) => ({
+      src,
       caption: `Final Report — Page ${i + 1}`,
       alt: `GVR Process Automation final report page ${i + 1}`,
     })),
