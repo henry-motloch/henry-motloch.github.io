@@ -1,6 +1,7 @@
 
 import { ChevronDown, Linkedin, FileText } from 'lucide-react';
 import { Avatar, AvatarImage, AvatarFallback } from "@/components/ui/avatar";
+import profilePic from '@/assets/profile.jpg';
 
 const Hero = () => {
   return <section className="min-h-screen flex items-center justify-center relative bg-gradient-to-b from-gray-50 to-white">
@@ -8,7 +9,7 @@ const Hero = () => {
         <div className="max-w-4xl mx-auto animate-fade-up">
           <div className="flex flex-col md:flex-row items-center gap-8 mb-12">
             <Avatar className="w-48 h-48 border-4 border-white shadow-lg">
-              <AvatarImage src="/lovable-uploads/1139eff2-4f0b-4af7-8817-cc6daf689ad8.png" alt="Henry Motloch" />
+              <AvatarImage src={profilePic} alt="Henry Motloch" width={512} height={512} loading="eager" fetchPriority="high" />
               <AvatarFallback>HM</AvatarFallback>
             </Avatar>
             <div className="text-center md:text-left">
