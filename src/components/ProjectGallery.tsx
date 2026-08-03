@@ -2,6 +2,7 @@
 import { useState } from 'react';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { usePreloadImages } from '@/hooks/use-preload-images';
 
 const ProjectGallery = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -104,6 +105,8 @@ const ProjectGallery = () => {
     }
   ];
 
+  usePreloadImages(projectImages.map((i) => i.src), currentIndex);
+
   const goToPrevious = () => {
     setCurrentIndex((prevIndex) => 
       prevIndex === 0 ? projectImages.length - 1 : prevIndex - 1
@@ -150,6 +153,8 @@ const ProjectGallery = () => {
               <img 
                 src={projectImages[currentIndex].src} 
                 alt={projectImages[currentIndex].alt}
+                loading="eager"
+                decoding="async"
                 className="w-full object-contain max-h-[800px]"
               />
               
