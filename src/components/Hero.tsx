@@ -1,6 +1,7 @@
 
 import { ChevronDown, Linkedin, FileText } from 'lucide-react';
 import { Avatar, AvatarImage, AvatarFallback } from "@/components/ui/avatar";
+import profilePic from '@/assets/profile.jpg';
 
 const Hero = () => {
   return <section className="min-h-screen flex items-center justify-center relative bg-gradient-to-b from-gray-50 to-white">
