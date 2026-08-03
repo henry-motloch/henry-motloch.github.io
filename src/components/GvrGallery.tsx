@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { usePreloadImages } from '@/hooks/use-preload-images';
 import cover from '@/assets/gvr/GVR_cover.png';
 import gvr1 from '@/assets/gvr/GVR1.jpg';
 import gvr2 from '@/assets/gvr/GVR2.jpg';
@@ -51,6 +52,8 @@ const GvrGallery = () => {
     })),
   ];
 
+  usePreloadImages(projectImages.map((i) => i.src), currentIndex);
+
   const goToPrevious = () =>
     setCurrentIndex((p) => (p === 0 ? projectImages.length - 1 : p - 1));
   const goToNext = () =>
@@ -93,7 +96,8 @@ const GvrGallery = () => {
                 src={projectImages[currentIndex].src}
                 alt={projectImages[currentIndex].alt}
                 className="w-full object-contain max-h-[800px] transition-opacity"
-                loading="lazy"
+                loading="eager"
+                decoding="async"
               />
               <div className="absolute inset-0 flex items-center justify-between p-4">
                 <button onClick={goToPrevious} className="bg-black/30 hover:bg-black/50 text-white rounded-full p-2 transition-colors" aria-label="Previous image">

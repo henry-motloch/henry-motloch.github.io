@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { usePreloadImages } from '@/hooks/use-preload-images';
 
 const BitmanGallery = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -88,6 +89,8 @@ const BitmanGallery = () => {
     }
   ];
 
+  usePreloadImages(projectImages.map((i) => i.src), currentIndex);
+
   const goToPrevious = () => {
     setCurrentIndex((prevIndex) => 
       prevIndex === 0 ? projectImages.length - 1 : prevIndex - 1
@@ -134,7 +137,8 @@ const BitmanGallery = () => {
                 src={projectImages[currentIndex].src} 
                 alt={projectImages[currentIndex].alt}
                 className="w-full object-contain max-h-[800px] transition-opacity"
-                loading="lazy"
+                loading="eager"
+                decoding="async"
               />
               
               <div className="absolute inset-0 flex items-center justify-between p-4">
